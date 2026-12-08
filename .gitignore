@@ -10,3 +10,7 @@ dist/
 .DS_Store
 Thumbs.db
 .claude/worktrees/
+
+# Database schema is kept out of the public repo
+/migrations/
+/supabase/migrations/
