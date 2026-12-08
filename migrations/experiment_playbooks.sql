@@ -1,2 +1,0 @@
--- DEPRECATED: playbook_id column approach — use experiment_separate_playbook_tables.sql instead.
--- BPB = exp_* tables | XF = xf_* | TECH = tech_* (fully separate table sets).

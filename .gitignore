@@ -16,3 +16,7 @@ Thumbs.db
 
 # Which 6-Day invites the server has already emailed
 fsos-backend/.six-day-invites-sent.json
+
+# Database schema is kept out of the public repo
+/migrations/
+/supabase/migrations/
