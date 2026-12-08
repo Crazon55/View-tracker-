@@ -8,8 +8,9 @@ ENV VITE_BASE_API_URL='https://snoboard-backend-32085867405.asia-south1.run.app'
 # Seeding uses same-origin /api/seeding (vite proxy / gateway) — do not hardcode a
 # different Cloud Run host here (that API has no seeding routes and returns errors).
 ENV VITE_SEEDING_MOCK='false'
-ENV VITE_SUPABASE_URL='https://fxsfhooszmzpmwcaclsd.supabase.co'
-ENV VITE_SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ4c2Zob29zem16cG13Y2FjbHNkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzAzNDU4NTEsImV4cCI6MjA4NTkyMTg1MX0.l_KXhMjIE7_GueM4SZQh5o_yTghDe1d8TCP7FxwIFDs'
+# Pass both with --build-arg, or keep them in the server's .env
+ARG VITE_SUPABASE_URL
+ARG VITE_SUPABASE_ANON_KEY
 
 # Copy package files
 COPY package*.json ./
